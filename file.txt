@@ -1,1 +1,2 @@
-Today we are going to learn just basic things for linux and git
+Today we are going to learn just basic things for linux and git.
+So we created  first version now term for 2nd version.
