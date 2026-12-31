@@ -3,3 +3,5 @@ So we created  first version now term for 2nd version.
 Now we created a third version.
 merge topic.
 We ARE GOINT TO LEARN MERGE TOPIC B1 branch. 
+NOW WE CREATED SOME VERSION IN B1 BRANCH.
+IN MASTER BRANCH A DEVELOPER UPDATE ONE FEATURE.
