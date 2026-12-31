@@ -4,3 +4,4 @@ Now we created a third version.
 merge topic.
 We ARE GOINT TO LEARN MERGE TOPIC B1 branch. 
 I'm B developer work on C1 branch.
+And my project has been completed in C1 branch.
